@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLUS会员直播间素材生成器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>生成直播素材</h1>
+            <p>轻松创建符合需求的直播素材</p>
+        </header>
+
+        <section class="upload-area">
+            <h3>上传模板图片</h3>
+            <input type="file" id="template-upload" accept="image/*" multiple>
+            <span class="file-info">尚未选择文件</span>
+            <div id="image-preview" class="image-preview"></div>
+        </section>
+
+        <section class="input-area">
+            <h3>输入活动信息</h3>
+            <input type="date" id="event-date" placeholder="活动日期">
+            <textarea id="event-description" placeholder="活动描述"></textarea>
+            <input type="color" id="brand-color" value="#ff0000" placeholder="品牌色">
+        </section>
+
+        <section class="node-area">
+            <h3>输入营销节点</h3>
+            <input type="text" id="marketing-node" placeholder="如：母亲节">
+            <button id="generate-theme">生成直播主题</button>
+            <div id="generated-theme"></div>
+        </section>
+
+        <section class="preview-area">
+            <h3>预览区</h3>
+            <div id="template-preview" class="preview"></div>
+        </section>
+
+        <footer>
+            <button id="generate-button">生成并下载</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

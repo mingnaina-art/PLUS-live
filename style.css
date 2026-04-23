@@ -1,0 +1,124 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f3f6fb;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #333;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 16px;
+    color: #666;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+section h3 {
+    color: #444;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+input[type="file"], input[type="text"], input[type="date"], textarea, input[type="color"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-bottom: 12px;
+    font-size: 14px;
+    transition: border 0.3s ease;
+}
+
+input[type="file"]:hover, input[type="text"]:hover, input[type="date"]:hover, textarea:hover, input[type="color"]:hover {
+    border-color: #ff4f00;
+}
+
+textarea {
+    resize: none;
+    height: 120px;
+}
+
+.file-info {
+    color: #888;
+    font-size: 14px;
+}
+
+.image-preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.image-preview img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+button {
+    padding: 14px 25px;
+    background-color: #ff4f00;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #d84300;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+footer button {
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    section h3 {
+        font-size: 16px;
+    }
+}
